@@ -1,0 +1,54 @@
+@keyframes shimmer {
+    0%   { background-position: -800px 0; }
+    100% { background-position:  800px 0; }
+  }
+  
+  .shimmer {
+    background: linear-gradient(
+      90deg,
+      var(--surface) 25%,
+      var(--surface-hover) 50%,
+      var(--surface) 75%
+    );
+    background-size: 1600px 100%;
+    animation: shimmer 1.5s infinite linear;
+    border-radius: 6px;
+  }
+  
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 1.25rem;
+  }
+  
+  .card {
+    border-radius: var(--radius);
+    overflow: hidden;
+    background: var(--surface);
+    border: 1px solid var(--border);
+  }
+  
+  .poster {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    composes: shimmer;
+  }
+  
+  .info {
+    padding: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .line {
+    height: 12px;
+    width: 80%;
+    composes: shimmer;
+  }
+  
+  .lineShort {
+    height: 10px;
+    width: 40%;
+    composes: shimmer;
+  }

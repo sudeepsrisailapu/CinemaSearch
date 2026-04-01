@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Data (large files – download separately)
+backend/data/*.csv
+backend/data/*.zip
+
+# Node
+node_modules/
+frontend/dist/
+
+# Env
+.env
+frontend/.env
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
